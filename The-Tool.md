@@ -3,6 +3,7 @@ The Solo Mode tool is small and lightweight. It will throw pop-ups at you, if yo
 [Screen Shot of UI](https://drive.google.com/file/d/1xCnJkV89f397NnabMypG7ddbGMHEgd0_/view?usp=sharing)
 
 * .PURPOSE 
+
 ** Disables the ports used by match making on the local client to prevent random users from joining you
 
 * .FAQ
@@ -11,4 +12,5 @@ The Solo Mode tool is small and lightweight. It will throw pop-ups at you, if yo
 **  Recommend to: Run Powershell ISE as Admin, and launch the script from there
 
 * .WARNING
+
 ** This file modifies your Destiny 2 experience outside of what may be considered the normal permaters of game play. Use at your own risk.
