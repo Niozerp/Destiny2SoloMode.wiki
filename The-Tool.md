@@ -4,13 +4,12 @@ The Solo Mode tool is small and lightweight. It will throw pop-ups at you, if yo
 
 .PURPOSE
     
-     Disables the ports used by match making on the local client to prevent random users from joining you
+Disables the ports used by match making on the local client to prevent random users from joining you
 
 .FAQ
-    Recommend to: Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+Recommend to: Set-ExecutionPolicy -ExecutionPolicy Unrestricted
     
-     Recommend to: Run Powershell ISE as Admin, and launch the script from there
+ Recommend to: Run Powershell ISE as Admin, and launch the script from there
 
 .WARNING
-    
-     This file modifies your Destiny 2 experience outside of what may be considered the normal permaters of game play. Use at your own risk.
+This file modifies your Destiny 2 experience outside of what may be considered the normal permaters of game play. Use at your own risk.
